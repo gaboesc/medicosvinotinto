@@ -290,6 +290,17 @@ footer img{height:38px}
 }
 .hero-live{display:none}
 .cd-done .count{display:none}.cd-done .count-label{display:none}.cd-done .hero-live{display:inline-flex}
+/* EN VIVO EN PORTADA (durante el torneo) */
+.h-card{display:block;min-width:min(330px,86vw);border:1px solid rgba(233,183,195,.55);border-radius:20px;padding:16px 18px;background:rgba(92,16,35,.82);backdrop-filter:blur(10px)}
+.h-card .mono{color:var(--blush);font-size:.6rem}
+.h-card b{display:block;font-family:var(--display);font-stretch:112%;font-weight:800;text-transform:uppercase;font-size:1.2rem;line-height:1.1;margin:6px 0 4px}
+.h-card span.s{font-size:.84rem;color:var(--blush);display:block}
+.h-card em{font-style:normal;display:inline-block;margin-top:10px;font-size:.82rem;font-weight:600;background:#fff;color:var(--wine);padding:7px 14px;border-radius:99px}
+.home-live{padding:30px 0 10px}
+.home-live .hl-head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:4px}
+.home-live h2{font-family:var(--display);font-stretch:118%;font-weight:800;text-transform:uppercase;font-size:clamp(1.5rem,3vw,2.4rem);line-height:1}
+.home-live .cup-t{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rose);margin:22px 0 10px}
+@media (min-width:760px){.home-live .hl-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}.home-live .hl-cols .w-cards{grid-template-columns:1fr}}
 
 @media (max-width:1060px){
   .links{display:none}.burger{display:block}
@@ -327,12 +338,16 @@ footer img{height:38px}
       <div class="hero-row">
         <p class="lead" style="max-width:46ch">La selección de médicos de Venezuela. Desde 2014 llevamos la vinotinto al Mundial de Fútbol Médico, uniendo deporte, ciencia y hermandad entre colegas.</p>
         <div>
-          <div class="count-label">Costa Rica 2026 · faltan</div><a class="cta fill hero-live" href="#resultados">Resultados en vivo →</a>
+          <div class="count-label">Costa Rica 2026 · faltan</div><a class="hero-live" href="#resultados" id="h-next"><span class="h-card"><span class="mono">WMFC Costa Rica 2026 · en vivo</span><b>Resultados en vivo</b><em>Ver partidos y tablas →</em></span></a>
           <div class="count"><div><b id="cd-d">--</b><span>días</span></div><div><b id="cd-h">--</b><span>horas</span></div><div><b id="cd-m">--</b><span>min</span></div><div><b id="cd-s">--</b><span>seg</span></div></div>
         </div>
       </div>
     </div>
   </header>
+  <section class="wrap home-live" id="home-live" hidden>
+    <div class="hl-head"><div><p class="mono">En vivo · WMFC Costa Rica 2026 · hora de Costa Rica (UTC-6)</p><h2>Venezuela en el Mundial</h2></div><a class="cta" href="#resultados">Tablas y todos los partidos →</a></div>
+    <div class="hl-cols"><div><p class="cup-t">Copa Vogel · Masters +45 · fútbol 7</p><div class="w-cards" id="hl-vogel"></div></div><div><p class="cup-t">Copa Morell · Open · fútbol 11</p><div class="w-cards" id="hl-morell"></div></div></div>
+  </section>
   <div class="wrap tiles">
     <a class="tile" href="#nosotros"><img src="img-dublin-2025-equipo.jpg" alt=""><span class="arrow">→</span><span class="mono">01</span><h3>Quiénes somos</h3><p>Una organización científico-deportiva.</p></a>
     <a class="tile" href="#trayectoria"><img src="img-natal-2014-equipo.jpg" alt=""><span class="arrow">→</span><span class="mono">02</span><h3>Trayectoria</h3><p>9 mundiales · 4.º lugar en Natal 2014.</p></a>
@@ -741,9 +756,25 @@ $('#form').addEventListener('submit',async e=>{e.preventDefault();const ok=$('#o
     $('#w-next').innerHTML=nx?`<div class="w-next"><span class="mono">${live(nx)?'Jugando ahora':'Próximo partido de Venezuela'} · ${CUPS[nx.cup]}</span><b>${esc(nx.local)} vs ${esc(nx.visita)}</b><span>${fdate(nx.fecha)} · ${esc(nx.hora)} (hora de Costa Rica) · ${esc(nx.cancha||'')}</span></div>`:'';
   }
 
+  // Portada: visible solo mientras dura el torneo (hasta el 19 dic, hora CR)
+  const TOURNEY_END=new Date('2026-12-20T00:00:00-06:00');
+  function renderHome(){
+    const box=$('#home-live'); if(!box||!DATA) return;
+    if(new Date()>=TOURNEY_END){box.hidden=true;return}
+    box.hidden=false;
+    const all=[]; Object.keys(CUPS).forEach(k=>{const g=DATA[k];if(!g)return;
+      const mine=[...g.partidos,...(g.fase_final||[])].filter(isVE).sort((a,b)=>t(a)-t(b));
+      const nx=nextVE(mine); const el=$('#hl-'+k); if(el) el.innerHTML=mine.map(m=>card(m,nx)).join('');
+      mine.forEach(m=>all.push({...m,cup:k}))});
+    const nx=nextVE(all), last=all.filter(played).sort((a,b)=>t(b)-t(a))[0];
+    const h=$('#h-next'); if(!h) return;
+    if(nx) h.innerHTML=`<span class="h-card"><span class="mono">${live(nx)?'Jugando ahora':'Próximo partido'} · ${CUPS[nx.cup]}</span><b>${esc(nx.local)} vs ${esc(nx.visita)}</b><span class="s">${fdate(nx.fecha)} · ${esc(nx.hora)} (hora CR) · ${esc(nx.cancha||'')}</span>${last?`<span class="s">Último: ${esc(last.local)} ${last.gl}–${last.gv} ${esc(last.visita)} (${CUPS[last.cup]})</span>`:''}<em>Resultados y tablas →</em></span>`;
+    else if(last) h.innerHTML=`<span class="h-card"><span class="mono">Último resultado · ${CUPS[last.cup]}</span><b>${esc(last.local)} ${last.gl} – ${last.gv} ${esc(last.visita)}</b><em>Resultados y tablas →</em></span>`;
+  }
+
   document.querySelectorAll('#w-tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#w-tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');CUP=b.dataset.cup;render()});
   fetch('data/wmfc.json?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()})
-    .then(d=>{DATA=d;renderNext();render();setInterval(()=>{renderNext();render()},60000)})
+    .then(d=>{DATA=d;const go=()=>{renderNext();render();renderHome()};go();setInterval(go,60000)})
     .catch(()=>{$('#w-body').innerHTML='<div class="w-err">No pudimos cargar los partidos. Intenta recargar la página o revisa <a href="https://www.instagram.com/medicosvinotinto/" target="_blank" rel="noopener" style="color:var(--rose)">@medicosvinotinto</a>.</div>'});
 })();
 </script>
