@@ -346,7 +346,7 @@ footer img{height:38px}
   </header>
   <section class="wrap home-live" id="home-live" hidden>
     <div class="hl-head"><div><p class="mono">En vivo · WMFC Costa Rica 2026 · hora de Costa Rica (UTC-6)</p><h2>Venezuela en el Mundial</h2></div><a class="cta" href="#resultados">Tablas y todos los partidos →</a></div>
-    <div class="hl-cols"><div><p class="cup-t">Copa Vogel · Masters +45 · fútbol 7</p><div class="w-cards" id="hl-vogel"></div></div><div><p class="cup-t">Copa Morell · Open · fútbol 11</p><div class="w-cards" id="hl-morell"></div></div></div>
+    <div class="hl-cols"><div><p class="cup-t">Copa Morell · Open · fútbol 11</p><div class="w-cards" id="hl-morell"></div></div><div><p class="cup-t">Copa Vogel · Masters +45 · fútbol 7</p><div class="w-cards" id="hl-vogel"></div></div></div>
   </section>
   <div class="wrap tiles">
     <a class="tile" href="#nosotros"><img src="img-dublin-2025-equipo.jpg" alt=""><span class="arrow">→</span><span class="mono">01</span><h3>Quiénes somos</h3><p>Una organización científico-deportiva.</p></a>
@@ -438,8 +438,8 @@ footer img{height:38px}
   <section class="body" style="padding-top:34px"><div class="wrap">
     <div id="w-next"></div>
     <div class="w-tabs" id="w-tabs" role="tablist">
-      <button data-cup="vogel" class="on">Copa Vogel<small>Masters +45 · fútbol 7</small></button>
-      <button data-cup="morell">Copa Morell<small>Open · fútbol 11</small></button>
+      <button data-cup="morell" class="on">Copa Morell<small>Open · fútbol 11</small></button>
+      <button data-cup="vogel">Copa Vogel<small>Masters +45 · fútbol 7</small></button>
     </div>
     <div id="w-body"><p class="w-note">Cargando partidos…</p></div>
     <div class="next"><span class="mono">Siguiente</span><a href="#plantilla">Plantilla →</a></div>
@@ -687,14 +687,14 @@ $('#form').addEventListener('submit',async e=>{e.preventDefault();const ok=$('#o
   if(sent)e.target.reset();btn.disabled=false;btn.textContent='Enviar →';});
 /* ============ VENEZUELA EN EL WMFC: lee data/wmfc.json ============ */
 (function(){
-  const VE='Venezuela', CUPS={vogel:'Copa Vogel',morell:'Copa Morell'}, MATCH_MIN=100;
+  const VE='Venezuela', CUPS={morell:'Copa Morell',vogel:'Copa Vogel'}, MATCH_MIN=100;
   const DIAS=['dom','lun','mar','mié','jue','vie','sáb'], MESES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
   const t=m=>new Date(`${m.fecha}T${m.hora}:00-06:00`);
   const played=m=>m.gl!=null&&m.gv!=null;
   const isVE=m=>m.local===VE||m.visita===VE;
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
   const fdate=f=>{const [y,mo,d]=f.split('-').map(Number);const w=new Date(Date.UTC(y,mo-1,d)).getUTCDay();return `${DIAS[w]} ${d} ${MESES[mo-1]}`};
-  let DATA=null, CUP='vogel';
+  let DATA=null, CUP='morell';
 
   function result(m){ if(!played(m)) return null;
     const ve=m.local===VE?m.gl:m.gv, ot=m.local===VE?m.gv:m.gl;
