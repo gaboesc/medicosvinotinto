@@ -1,0 +1,28 @@
+{
+  "vogel": {
+    "grupo": "A",
+    "equipos": ["Costa Rica", "Canadá B", "Venezuela", "México A"],
+    "partidos": [
+      {"fecha":"2026-12-13","hora":"10:40","cancha":"Pitch 3 · Proyecto Gol","local":"Venezuela","visita":"México A","gl":null,"gv":null},
+      {"fecha":"2026-12-13","hora":"12:00","cancha":"Pitch 3 · Proyecto Gol","local":"Costa Rica","visita":"Canadá B","gl":null,"gv":null},
+      {"fecha":"2026-12-14","hora":"08:00","cancha":"Pitch 3 · Proyecto Gol","local":"Costa Rica","visita":"Venezuela","gl":null,"gv":null},
+      {"fecha":"2026-12-14","hora":"09:20","cancha":"Pitch 3 · Proyecto Gol","local":"Canadá B","visita":"México A","gl":null,"gv":null},
+      {"fecha":"2026-12-15","hora":"10:40","cancha":"Pitch 3 · Proyecto Gol","local":"Canadá B","visita":"Venezuela","gl":null,"gv":null},
+      {"fecha":"2026-12-15","hora":"12:00","cancha":"Pitch 3 · Proyecto Gol","local":"México A","visita":"Costa Rica","gl":null,"gv":null}
+    ],
+    "fase_final": []
+  },
+  "morell": {
+    "grupo": "E",
+    "equipos": ["República Checa", "Venezuela", "España", "Ecuador"],
+    "partidos": [
+      {"fecha":"2026-12-13","hora":"12:00","cancha":"Pitch 5 · Proyecto Gol","local":"República Checa","visita":"Venezuela","gl":null,"gv":null},
+      {"fecha":"2026-12-13","hora":"13:40","cancha":"Pitch 5 · Proyecto Gol","local":"España","visita":"Ecuador","gl":null,"gv":null},
+      {"fecha":"2026-12-14","hora":"08:00","cancha":"Pitch 8 · Estadio Piedades, Santa Ana","local":"República Checa","visita":"España","gl":null,"gv":null},
+      {"fecha":"2026-12-14","hora":"09:40","cancha":"Pitch 8 · Estadio Piedades, Santa Ana","local":"Venezuela","visita":"Ecuador","gl":null,"gv":null},
+      {"fecha":"2026-12-15","hora":"12:00","cancha":"Pitch 5 · Proyecto Gol","local":"Venezuela","visita":"España","gl":null,"gv":null},
+      {"fecha":"2026-12-15","hora":"13:40","cancha":"Pitch 5 · Proyecto Gol","local":"Ecuador","visita":"República Checa","gl":null,"gv":null}
+    ],
+    "fase_final": []
+  }
+}

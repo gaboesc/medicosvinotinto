@@ -235,6 +235,62 @@ footer{background:#0b0306;padding:34px 0;border-top:1px solid var(--line)}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;color:var(--g1);font-size:.82rem}
 footer img{height:38px}
 
+/* WMFC EN VIVO (mobile-first) */
+.w-next{border:1px solid rgba(233,183,195,.45);border-radius:20px;padding:18px;background:linear-gradient(160deg,var(--vino),var(--wine));margin-bottom:22px}
+.w-next .mono{color:var(--blush)}
+.w-next b{display:block;font-family:var(--display);font-stretch:112%;font-weight:800;text-transform:uppercase;font-size:1.25rem;line-height:1.1;margin-top:6px}
+.w-next span{font-size:.88rem;color:var(--blush)}
+.w-tabs{display:flex;width:100%;border:1px solid var(--line);border-radius:18px;padding:5px;background:var(--night);margin-bottom:22px;gap:4px}
+.w-tabs button{flex:1;background:none;border:0;color:#eadde0;font:500 .84rem/1.25 var(--body);padding:10px 8px;border-radius:14px;cursor:pointer}
+.w-tabs button small{display:block;font-family:var(--mono);font-size:.56rem;letter-spacing:.1em;text-transform:uppercase;opacity:.75;margin-top:2px}
+.w-tabs button.on{background:#fff;color:var(--wine)}
+.w-h{font-family:var(--display);font-stretch:112%;font-weight:800;text-transform:uppercase;font-size:1.15rem;margin:34px 0 14px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.w-h .mono{font-size:.62rem}
+.w-cards{display:grid;gap:12px}
+.w-card{border:1px solid var(--line);border-radius:20px;padding:16px;background:rgba(30,9,16,.75);position:relative}
+.w-card.is-next{border-color:var(--rose);box-shadow:0 0 0 1px var(--rose) inset}
+.w-meta{display:flex;justify-content:space-between;gap:10px;font-family:var(--mono);font-size:.64rem;letter-spacing:.1em;text-transform:uppercase;color:var(--g1)}
+.w-meta b{color:#fff;font-weight:500}
+.w-teams{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;margin:14px 0 12px}
+.w-team{font-family:var(--display);font-stretch:108%;font-weight:700;text-transform:uppercase;font-size:.98rem;line-height:1.1}
+.w-team.r{text-align:right}
+.w-team.ve{color:var(--rose)}
+.w-score{font-family:var(--display);font-stretch:125%;font-weight:900;font-size:1.9rem;line-height:1;white-space:nowrap}
+.w-score.tbd{font-family:var(--mono);font-size:.68rem;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--g1);border:1px dashed var(--g2);border-radius:99px;padding:6px 10px}
+.w-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:.8rem;color:var(--g1)}
+.w-badge{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;padding:5px 10px;border-radius:99px;color:#fff;white-space:nowrap}
+.w-badge.g{background:#1f8a4c}.w-badge.e{background:#6f6266}.w-badge.p{background:#c0392b}
+.w-badge.nx{background:#fff;color:var(--wine)}.w-badge.live{background:var(--rose);color:var(--wine)}
+.w-tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:18px;background:rgba(30,9,16,.75)}
+.w-table{width:100%;border-collapse:collapse;font-size:.84rem;min-width:340px}
+.w-table th{font-family:var(--mono);font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;color:var(--g1);font-weight:500;padding:12px 6px;text-align:center}
+.w-table td{padding:11px 6px;text-align:center;border-top:1px solid var(--line)}
+.w-table th:nth-child(2),.w-table td:nth-child(2){text-align:left}
+.w-table td:first-child{color:var(--g1);width:26px}
+.w-table td.pts{font-weight:700}
+.w-table tr.ve td{background:rgba(163,36,67,.45);color:#fff}
+.w-table tr.ve td:nth-child(2){font-weight:600}
+.w-note{font-size:.78rem;color:var(--g1);margin-top:10px}
+.w-list{border:1px solid var(--line);border-radius:18px;background:rgba(30,9,16,.75)}
+.w-row{display:grid;grid-template-columns:78px 1fr;gap:10px;padding:12px 14px;border-top:1px solid var(--line);font-size:.86rem;align-items:center}
+.w-row:first-child{border-top:0}
+.w-row .t{white-space:nowrap;font-family:var(--mono);font-size:.62rem;letter-spacing:.06em;color:var(--g1);line-height:1.4}
+.w-row .m{display:flex;justify-content:space-between;gap:10px}
+.w-row .m em{font-style:normal;font-weight:700;white-space:nowrap}
+.w-row .m em.tbd{font-weight:400;color:var(--g1);font-size:.78rem}
+.w-row .ve{color:var(--rose);font-weight:600}
+.w-final{border:1px dashed var(--g2);border-radius:20px;padding:22px;text-align:center;color:var(--g1)}
+.w-final b{display:block;font-family:var(--display);font-stretch:112%;font-weight:800;text-transform:uppercase;font-size:1.2rem;color:#fff;margin-top:4px}
+.w-err{padding:18px;border-radius:16px;background:var(--night);border:1px solid var(--line);color:var(--g1)}
+@media (min-width:760px){
+  .w-cards{grid-template-columns:repeat(3,1fr)}
+  .w-tabs{display:inline-flex;width:auto}.w-tabs button{flex:none;padding:10px 22px}
+  .w-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .w-team{font-size:1.05rem}
+}
+.hero-live{display:none}
+.cd-done .count{display:none}.cd-done .count-label{display:none}.cd-done .hero-live{display:inline-flex}
+
 @media (max-width:1060px){
   .links{display:none}.burger{display:block}
   .links.open{display:flex;flex-direction:column;position:fixed;top:78px;left:0;right:0;background:var(--ink);padding:18px 5vw 26px;border-bottom:1px solid var(--line)}
@@ -253,7 +309,7 @@ footer img{height:38px}
   <div class="wrap">
     <a class="brand" href="#inicio"><img src="img-logo-sm.png" alt="Logo AVEMEF"><span><b>AVEMEF</b><small>Médicos Vinotinto</small></span></a>
     <div class="links" id="links">
-      <a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#mundial">El Mundial</a><a href="#trayectoria">Trayectoria</a><a href="#costa-rica">Costa Rica 2026</a><a href="#plantilla">Plantilla</a><a href="#fundadores">Fundadores</a><a href="#galeria">Galería</a><a href="#contacto">Contacto</a>
+      <a href="#inicio">Inicio</a><a href="#nosotros">Nosotros</a><a href="#mundial">El Mundial</a><a href="#trayectoria">Trayectoria</a><a href="#costa-rica">Costa Rica 2026</a><a href="#resultados">Resultados</a><a href="#plantilla">Plantilla</a><a href="#fundadores">Fundadores</a><a href="#galeria">Galería</a><a href="#contacto">Contacto</a>
     </div>
     <a class="ig-btn nav-ig" href="https://www.instagram.com/medicosvinotinto/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg><span>@medicosvinotinto</span></a>
     <button class="burger" aria-label="Menú" onclick="document.getElementById('links').classList.toggle('open')">☰</button>
@@ -271,7 +327,7 @@ footer img{height:38px}
       <div class="hero-row">
         <p class="lead" style="max-width:46ch">La selección de médicos de Venezuela. Desde 2014 llevamos la vinotinto al Mundial de Fútbol Médico, uniendo deporte, ciencia y hermandad entre colegas.</p>
         <div>
-          <div class="count-label">Costa Rica 2026 · faltan</div>
+          <div class="count-label">Costa Rica 2026 · faltan</div><a class="cta fill hero-live" href="#resultados">Resultados en vivo →</a>
           <div class="count"><div><b id="cd-d">--</b><span>días</span></div><div><b id="cd-h">--</b><span>horas</span></div><div><b id="cd-m">--</b><span>min</span></div><div><b id="cd-s">--</b><span>seg</span></div></div>
         </div>
       </div>
@@ -280,7 +336,7 @@ footer img{height:38px}
   <div class="wrap tiles">
     <a class="tile" href="#nosotros"><img src="img-dublin-2025-equipo.jpg" alt=""><span class="arrow">→</span><span class="mono">01</span><h3>Quiénes somos</h3><p>Una organización científico-deportiva.</p></a>
     <a class="tile" href="#trayectoria"><img src="img-natal-2014-equipo.jpg" alt=""><span class="arrow">→</span><span class="mono">02</span><h3>Trayectoria</h3><p>9 mundiales · 4.º lugar en Natal 2014.</p></a>
-    <a class="tile" href="#costa-rica"><img src="img-cancha-noche.jpg" alt=""><span class="arrow">→</span><span class="mono">03</span><h3>Costa Rica 2026</h3><p>12 – 19 de diciembre · San José.</p></a>
+    <a class="tile" href="#resultados"><img src="img-cancha-noche.jpg" alt=""><span class="arrow">→</span><span class="mono">03</span><h3>Costa Rica 2026</h3><p>Partidos, resultados y tablas en vivo.</p></a>
     <a class="tile" href="#plantilla"><img src="img-dublin-2025-vogel.jpg" alt="" style="object-position:center 88%"><span class="arrow">→</span><span class="mono">04</span><h3>Plantilla</h3><p>Morell Cup y Vogel Cup (+45).</p></a>
   </div>
   <section class="wrap ig-sec">
@@ -345,7 +401,7 @@ footer img{height:38px}
   <section class="body"><div class="wrap cr-grid">
     <div>
       <p class="lead">Del 12 al 19 de diciembre, San José recibe el mundial en <strong>Proyecto Gol</strong>, el centro de alto rendimiento y casa de las selecciones nacionales de Costa Rica. Venezuela compite en la Morell Cup y en la Vogel Cup (+45).</p>
-      <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap"><a class="cta fill" href="#plantilla">Ver plantilla</a><a class="cta" href="https://wmfc2026.com" target="_blank" rel="noopener">wmfc2026.com ↗</a></div>
+      <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap"><a class="cta fill" href="#resultados">Resultados en vivo →</a><a class="cta" href="#plantilla">Ver plantilla</a><a class="cta" href="https://wmfc2026.com" target="_blank" rel="noopener">wmfc2026.com ↗</a></div>
       <div class="cr-photo"><img src="img-dublin-2025-vogel.jpg" alt="Equipo Vogel en Dublín 2025"><span>Vogel Cup · Dublín 2025</span></div>
     </div>
     <div class="cr-card">
@@ -358,7 +414,21 @@ footer img{height:38px}
       <div class="cr-row"><span>Saque inicial</span><b id="cd-inline">--</b></div>
     </div>
   </div>
-  <div class="wrap"><div class="next"><span class="mono">Siguiente</span><a href="#plantilla">Plantilla →</a></div></div></section>
+  <div class="wrap"><div class="next"><span class="mono">Siguiente</span><a href="#resultados">Resultados →</a></div></div></section>
+</main>
+
+<!-- ============ VENEZUELA EN EL WMFC (EN VIVO) ============ -->
+<main class="view" data-view="resultados">
+  <header class="page-head"><div class="bg" style="background-image:url(img-cancha-noche.jpg)"></div><div class="wrap"><p class="mono">Venezuela · WMFC Costa Rica 2026 · 13–19 dic</p><h1 class="h-xl">Venezuela<br>en el <span style="color:var(--rose)">WMFC</span></h1><p class="lead">Campeonato Mundial de Fútbol Médico · Costa Rica 2026. Todas las horas son de Costa Rica (UTC-6).</p></div></header>
+  <section class="body" style="padding-top:34px"><div class="wrap">
+    <div id="w-next"></div>
+    <div class="w-tabs" id="w-tabs" role="tablist">
+      <button data-cup="vogel" class="on">Copa Vogel<small>Masters +45 · fútbol 7</small></button>
+      <button data-cup="morell">Copa Morell<small>Open · fútbol 11</small></button>
+    </div>
+    <div id="w-body"><p class="w-note">Cargando partidos…</p></div>
+    <div class="next"><span class="mono">Siguiente</span><a href="#plantilla">Plantilla →</a></div>
+  </div></section>
 </main>
 
 <!-- ============ PLANTILLA ============ -->
@@ -429,7 +499,7 @@ const EDITIONS=[
   {y:2019,city:'Riviera Maya',c:'México',ve:true,img:'img-g-riviera-maya-2019-formacion.jpg',note:'Grupo C: debut ante Ucrania, luego Suecia.'},
   {y:2022,city:'Mar del Plata',c:'Argentina',ve:true,img:'img-mar-del-plata-2022-equipo.jpg',note:'Sexta participación. Debut ante Costa Rica.'},
   {y:2023,city:'Viena',c:'Austria',ve:true,img:'img-viena-2023-himno.jpg',note:'Debut ante España. Primera vez en la Vogel Cup (+45).'},
-  {y:2024,city:'Australia',c:'Australia',ve:true,note:'Participamos solo en la Vogel Cup (+45).'},
+  {y:2024,city:'Australia',c:'Australia',ve:true,img:'img-g-australia-2024-equipo.jpg',note:'Participamos solo en la Vogel Cup (+45).'},
   {y:2025,city:'Dublín',c:'Irlanda',ve:true,img:'img-dublin-2025-equipo.jpg',note:'Morell Cup y Vogel Cup (+45).'},
   {y:2026,city:'San José',c:'Costa Rica',next:true,img:'img-cancha-noche.jpg',note:'12 – 19 de diciembre · Proyecto Gol.'},
 ];
@@ -531,6 +601,12 @@ const GALLERY=[
   {y:2023,src:'img-g-viena-2023-noche.jpg',cap:'Viena 2023 · El grupo'},
   {y:2023,src:'img-g-viena-2023-terraza.jpg',cap:'Viena 2023 · Tercer tiempo'},
   {y:2023,src:'img-g-viena-2023-cervezas.jpg',cap:'Viena 2023 · Tercer tiempo'},
+  {y:2024,src:'img-g-australia-2024-equipo.jpg',cap:'Australia 2024 · Vogel Cup',star:1},
+  {y:2024,src:'img-g-australia-2024-bandera.jpg',cap:'Australia 2024 · Vogel Cup'},
+  {y:2024,src:'img-g-australia-2024-blanca.jpg',cap:'Australia 2024 · Uniforme blanco'},
+  {y:2024,src:'img-g-australia-2024-cancha.jpg',cap:'Australia 2024',pos:'center 62%'},
+  {y:2024,src:'img-g-australia-2024-gala.jpg',cap:'Australia 2024 · Ceremonia WMFC'},
+  {y:2024,src:'img-g-australia-2024-playa.jpg',cap:'Australia 2024 · Playa'},
   {y:2025,src:'img-dublin-2025-equipo.jpg',cap:'Dublín 2025',star:1},
   {y:2025,src:'img-dublin-2025-morell.jpg',cap:'Dublín 2025 · Morell Cup'},
   {y:2025,src:'img-dublin-2025-vogel.jpg',cap:'Dublín 2025 · Vogel Cup',pos:'center 88%'},
@@ -574,7 +650,7 @@ renderGallery('Destacadas');
 $('#lb').onclick=()=>$('#lb').classList.remove('on');
 
 function tick(){let ms=Math.max(0,KICKOFF-new Date());const d=Math.floor(ms/864e5),h=Math.floor(ms/36e5)%24,m=Math.floor(ms/6e4)%60,s=Math.floor(ms/1e3)%60;
-  $('#cd-d').textContent=d;$('#cd-h').textContent=String(h).padStart(2,'0');$('#cd-m').textContent=String(m).padStart(2,'0');$('#cd-s').textContent=String(s).padStart(2,'0');$('#cd-inline').textContent=`en ${d} días`}
+  $('#cd-d').textContent=d;$('#cd-h').textContent=String(h).padStart(2,'0');$('#cd-m').textContent=String(m).padStart(2,'0');$('#cd-s').textContent=String(s).padStart(2,'0');$('#cd-inline').textContent=`en ${d} días`;if(ms===0){$('.hero-row').classList.add('cd-done');$('#cd-inline').textContent='En curso'}}
 tick();setInterval(tick,1000);
 
 // router por secciones
@@ -594,6 +670,82 @@ $('#form').addEventListener('submit',async e=>{e.preventDefault();const ok=$('#o
   let sent=false;try{const r=await fetch('https://formsubmit.co/ajax/29723d2140a879fa764ac67c035702e8',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(data)});const j=await r.json();sent=String(j.success)==='true'}catch(err){}
   ok.style.display='block';ok.innerHTML=sent?`¡Gracias, ${$('#n').value||'colega'}! Recibimos tu mensaje y te responderemos pronto.`:`No pudimos enviar el mensaje. Escríbenos por Instagram <a href="https://www.instagram.com/medicosvinotinto/" target="_blank" rel="noopener"><b>@medicosvinotinto</b></a>.`;
   if(sent)e.target.reset();btn.disabled=false;btn.textContent='Enviar →';});
+/* ============ VENEZUELA EN EL WMFC: lee data/wmfc.json ============ */
+(function(){
+  const VE='Venezuela', CUPS={vogel:'Copa Vogel',morell:'Copa Morell'}, MATCH_MIN=100;
+  const DIAS=['dom','lun','mar','mié','jue','vie','sáb'], MESES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+  const t=m=>new Date(`${m.fecha}T${m.hora}:00-06:00`);
+  const played=m=>m.gl!=null&&m.gv!=null;
+  const isVE=m=>m.local===VE||m.visita===VE;
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+  const fdate=f=>{const [y,mo,d]=f.split('-').map(Number);const w=new Date(Date.UTC(y,mo-1,d)).getUTCDay();return `${DIAS[w]} ${d} ${MESES[mo-1]}`};
+  let DATA=null, CUP='vogel';
+
+  function result(m){ if(!played(m)) return null;
+    const ve=m.local===VE?m.gl:m.gv, ot=m.local===VE?m.gv:m.gl;
+    return ve>ot?['g','Ganó']:ve<ot?['p','Perdió']:['e','Empató']; }
+  function nextVE(list){ const now=new Date();
+    return list.filter(m=>isVE(m)&&!played(m)&&now<new Date(t(m).getTime()+MATCH_MIN*6e4)).sort((a,b)=>t(a)-t(b))[0]||null; }
+  function live(m){const now=new Date();return now>=t(m)&&now<new Date(t(m).getTime()+MATCH_MIN*6e4)}
+
+  function table(g){
+    const S={}; g.equipos.forEach(e=>S[e]={e,pj:0,g:0,em:0,p:0,gf:0,gc:0});
+    g.partidos.filter(played).forEach(m=>{const L=S[m.local],V=S[m.visita];if(!L||!V)return;
+      L.pj++;V.pj++;L.gf+=m.gl;L.gc+=m.gv;V.gf+=m.gv;V.gc+=m.gl;
+      if(m.gl>m.gv){L.g++;V.p++}else if(m.gl<m.gv){V.g++;L.p++}else{L.em++;V.em++}});
+    return Object.values(S).map(r=>({...r,dg:r.gf-r.gc,pts:r.g*3+r.em}))
+      .sort((a,b)=>b.pts-a.pts||b.dg-a.dg||b.gf-a.gf||a.e.localeCompare(b.e,'es'));
+  }
+
+  function card(m,nx){
+    const r=result(m), lv=!played(m)&&live(m);
+    const badge=r?`<span class="w-badge ${r[0]}">${r[1]}</span>`:lv?'<span class="w-badge live">En juego</span>':m===nx?'<span class="w-badge nx">Próximo</span>':'';
+    const fase=m.fase||m.ronda?`<span>${esc(m.fase||m.ronda)}</span>`:'';
+    return `<div class="w-card ${m===nx?'is-next':''}">
+      <div class="w-meta"><span>${fdate(m.fecha)} · <b>${esc(m.hora)}</b></span>${fase}</div>
+      <div class="w-teams"><div class="w-team ${m.local===VE?'ve':''}">${esc(m.local)}</div>
+        ${played(m)?`<div class="w-score">${m.gl} – ${m.gv}</div>`:'<div class="w-score tbd">Por jugar</div>'}
+        <div class="w-team r ${m.visita===VE?'ve':''}">${esc(m.visita)}</div></div>
+      <div class="w-foot"><span>${esc(m.cancha||'')}</span>${badge}</div></div>`;
+  }
+  const tm=n=>n===VE?`<span class="ve">${esc(n)}</span>`:esc(n);
+
+  function render(){
+    if(!DATA) return;
+    const g=DATA[CUP]; const all=[...g.partidos,...(g.fase_final||[])];
+    const nx=nextVE(all);
+    const mine=g.partidos.filter(isVE).sort((a,b)=>t(a)-t(b));
+    const rows=table(g);
+    const list=[...g.partidos].sort((a,b)=>t(a)-t(b));
+    const ff=g.fase_final||[];
+    $('#w-body').innerHTML=`
+      <h3 class="w-h">Partidos de Venezuela <span class="mono">${CUPS[CUP]} · Grupo ${esc(g.grupo)}</span></h3>
+      <div class="w-cards">${mine.map(m=>card(m,nx)).join('')}</div>
+      <div class="w-cols">
+        <div><h3 class="w-h">Tabla · Grupo ${esc(g.grupo)}</h3>
+          <div class="w-tablewrap"><table class="w-table"><thead><tr><th>#</th><th>Equipo</th><th>PJ</th><th>G</th><th>E</th><th>P</th><th>GF</th><th>GC</th><th>DG</th><th>Pts</th></tr></thead><tbody>
+          ${rows.map((r,i)=>`<tr class="${r.e===VE?'ve':''}"><td>${i+1}</td><td>${esc(r.e)}</td><td>${r.pj}</td><td>${r.g}</td><td>${r.em}</td><td>${r.p}</td><td>${r.gf}</td><td>${r.gc}</td><td>${r.dg>0?'+':''}${r.dg}</td><td class="pts">${r.pts}</td></tr>`).join('')}
+          </tbody></table></div>
+          <p class="w-note">Se calcula sola con los resultados: 3 pts por victoria, 1 por empate. Desempate: diferencia de goles y luego goles a favor.</p></div>
+        <div><h3 class="w-h">Todos los partidos del grupo</h3>
+          <div class="w-list">${list.map(m=>`<div class="w-row"><div class="t">${fdate(m.fecha)}<br>${esc(m.hora)}</div><div class="m"><span>${tm(m.local)} vs ${tm(m.visita)}</span>${played(m)?`<em>${m.gl} – ${m.gv}</em>`:'<em class="tbd">Por jugar</em>'}</div></div>`).join('')}</div></div>
+      </div>
+      <h3 class="w-h">Fase final <span class="mono">17–19 dic</span></h3>
+      ${ff.length?`<div class="w-cards">${[...ff].sort((a,b)=>t(a)-t(b)).map(m=>card(m,nx)).join('')}</div>`:'<div class="w-final"><span class="mono">Fase final · 17–19 dic</span><b>Por definir</b></div>'}`;
+  }
+
+  function renderNext(){
+    if(!DATA) return;
+    const all=[]; Object.keys(CUPS).forEach(k=>{const g=DATA[k];if(g)[...g.partidos,...(g.fase_final||[])].forEach(m=>all.push({...m,cup:k}))});
+    const nx=nextVE(all);
+    $('#w-next').innerHTML=nx?`<div class="w-next"><span class="mono">${live(nx)?'Jugando ahora':'Próximo partido de Venezuela'} · ${CUPS[nx.cup]}</span><b>${esc(nx.local)} vs ${esc(nx.visita)}</b><span>${fdate(nx.fecha)} · ${esc(nx.hora)} (hora de Costa Rica) · ${esc(nx.cancha||'')}</span></div>`:'';
+  }
+
+  document.querySelectorAll('#w-tabs button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#w-tabs button').forEach(x=>x.classList.remove('on'));b.classList.add('on');CUP=b.dataset.cup;render()});
+  fetch('data/wmfc.json?v='+Date.now(),{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()})
+    .then(d=>{DATA=d;renderNext();render();setInterval(()=>{renderNext();render()},60000)})
+    .catch(()=>{$('#w-body').innerHTML='<div class="w-err">No pudimos cargar los partidos. Intenta recargar la página o revisa <a href="https://www.instagram.com/medicosvinotinto/" target="_blank" rel="noopener" style="color:var(--rose)">@medicosvinotinto</a>.</div>'});
+})();
 </script>
 </body>
 </html>
