@@ -1,28 +1,38 @@
 {
   "vogel": {
     "grupo": "A",
+    "resultado_final": "Subcampeones del mundo · 2.º lugar",
     "equipos": ["Costa Rica", "Canadá B", "Venezuela", "México A"],
     "partidos": [
-      {"fecha":"2026-12-13","hora":"10:40","cancha":"Pitch 3 · Proyecto Gol","local":"Venezuela","visita":"México A","gl":null,"gv":null},
-      {"fecha":"2026-12-13","hora":"12:00","cancha":"Pitch 3 · Proyecto Gol","local":"Costa Rica","visita":"Canadá B","gl":null,"gv":null},
-      {"fecha":"2026-12-14","hora":"08:00","cancha":"Pitch 3 · Proyecto Gol","local":"Costa Rica","visita":"Venezuela","gl":null,"gv":null},
-      {"fecha":"2026-12-14","hora":"09:20","cancha":"Pitch 3 · Proyecto Gol","local":"Canadá B","visita":"México A","gl":null,"gv":null},
-      {"fecha":"2026-12-15","hora":"10:40","cancha":"Pitch 3 · Proyecto Gol","local":"Canadá B","visita":"Venezuela","gl":null,"gv":null},
-      {"fecha":"2026-12-15","hora":"12:00","cancha":"Pitch 3 · Proyecto Gol","local":"México A","visita":"Costa Rica","gl":null,"gv":null}
+      {"fecha":"2026-12-13","hora":"10:40","cancha":"Pitch 3 · Proyecto Gol","local":"Venezuela","visita":"México A","gl":5,"gv":3},
+      {"fecha":"2026-12-13","hora":"12:00","cancha":"Pitch 3 · Proyecto Gol","local":"Costa Rica","visita":"Canadá B","gl":4,"gv":3},
+      {"fecha":"2026-12-14","hora":"08:00","cancha":"Pitch 3 · Proyecto Gol","local":"Costa Rica","visita":"Venezuela","gl":1,"gv":0},
+      {"fecha":"2026-12-14","hora":"09:20","cancha":"Pitch 3 · Proyecto Gol","local":"Canadá B","visita":"México A","gl":3,"gv":1},
+      {"fecha":"2026-12-15","hora":"10:40","cancha":"Pitch 3 · Proyecto Gol","local":"Canadá B","visita":"Venezuela","gl":0,"gv":6},
+      {"fecha":"2026-12-15","hora":"12:00","cancha":"Pitch 3 · Proyecto Gol","local":"México A","visita":"Costa Rica","gl":1,"gv":2}
     ],
-    "fase_final": []
+    "fase_final": [
+      {"fase":"Cuartos de final","fecha":"2026-12-17","hora":"09:20","cancha":"Pitch 3 · Proyecto Gol","local":"Ucrania","visita":"Venezuela","gl":2,"gv":2,"pl":2,"pv":3},
+      {"fase":"Semifinal","fecha":"2026-12-18","hora":"08:00","cancha":"Pitch 3 · Proyecto Gol","local":"Venezuela","visita":"USA A","gl":5,"gv":2},
+      {"fase":"Final","fecha":"2026-12-19","hora":"09:20","cancha":"Pitch 1 · Proyecto Gol","local":"Venezuela","visita":"Colombia A","gl":2,"gv":6}
+    ]
   },
   "morell": {
     "grupo": "E",
+    "resultado_final": "10.º lugar",
     "equipos": ["República Checa", "Venezuela", "España", "Ecuador"],
     "partidos": [
-      {"fecha":"2026-12-13","hora":"12:00","cancha":"Pitch 5 · Proyecto Gol","local":"República Checa","visita":"Venezuela","gl":null,"gv":null},
-      {"fecha":"2026-12-13","hora":"13:40","cancha":"Pitch 5 · Proyecto Gol","local":"España","visita":"Ecuador","gl":null,"gv":null},
-      {"fecha":"2026-12-14","hora":"08:00","cancha":"Pitch 8 · Estadio Piedades, Santa Ana","local":"República Checa","visita":"España","gl":null,"gv":null},
-      {"fecha":"2026-12-14","hora":"09:40","cancha":"Pitch 8 · Estadio Piedades, Santa Ana","local":"Venezuela","visita":"Ecuador","gl":null,"gv":null},
-      {"fecha":"2026-12-15","hora":"12:00","cancha":"Pitch 5 · Proyecto Gol","local":"Venezuela","visita":"España","gl":null,"gv":null},
-      {"fecha":"2026-12-15","hora":"13:40","cancha":"Pitch 5 · Proyecto Gol","local":"Ecuador","visita":"República Checa","gl":null,"gv":null}
+      {"fecha":"2026-12-13","hora":"12:00","cancha":"Pitch 5 · Proyecto Gol","local":"República Checa","visita":"Venezuela","gl":3,"gv":2},
+      {"fecha":"2026-12-13","hora":"13:40","cancha":"Pitch 5 · Proyecto Gol","local":"España","visita":"Ecuador","gl":2,"gv":1},
+      {"fecha":"2026-12-14","hora":"08:00","cancha":"Pitch 8 · Estadio Piedades, Santa Ana","local":"República Checa","visita":"España","gl":1,"gv":2},
+      {"fecha":"2026-12-14","hora":"09:40","cancha":"Pitch 8 · Estadio Piedades, Santa Ana","local":"Venezuela","visita":"Ecuador","gl":4,"gv":2},
+      {"fecha":"2026-12-15","hora":"12:00","cancha":"Pitch 5 · Proyecto Gol","local":"Venezuela","visita":"España","gl":2,"gv":2},
+      {"fecha":"2026-12-15","hora":"13:40","cancha":"Pitch 5 · Proyecto Gol","local":"Ecuador","visita":"República Checa","gl":1,"gv":12}
     ],
-    "fase_final": []
+    "fase_final": [
+      {"fase":"Puestos 9–16 · Cuartos","fecha":"2026-12-17","hora":"12:00","cancha":"Pitch 5 · Proyecto Gol","local":"Ucrania","visita":"Venezuela","gl":1,"gv":4},
+      {"fase":"Puestos 9–16 · Semifinal","fecha":"2026-12-18","hora":"10:20","cancha":"Pitch 5 · Proyecto Gol","local":"Irlanda","visita":"Venezuela","gl":0,"gv":3},
+      {"fase":"Partido por el 9.º puesto","fecha":"2026-12-19","hora":"13:00","cancha":"Pitch 5 · Proyecto Gol","local":"Hungría","visita":"Venezuela","gl":3,"gv":1}
+    ]
   }
 }

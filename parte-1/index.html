@@ -299,6 +299,14 @@ footer img{height:38px}
 .home-live{padding:30px 0 10px}
 .home-live .hl-head{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:4px}
 .home-live h2{font-family:var(--display);font-stretch:118%;font-weight:800;text-transform:uppercase;font-size:clamp(1.5rem,3vw,2.4rem);line-height:1}
+.hl-badges{display:grid;gap:12px;margin-top:20px}
+.hl-badge{border-radius:20px;padding:18px 20px;background:linear-gradient(160deg,var(--vino),var(--wine));border:1px solid rgba(233,183,195,.45)}
+.hl-badge .mono{color:var(--blush);font-size:.62rem}
+.hl-badge b{display:block;font-family:var(--display);font-stretch:118%;font-weight:900;text-transform:uppercase;font-size:clamp(1.5rem,5vw,2.3rem);line-height:1;margin-top:6px}
+.hl-badge.gold b{color:#f1d38a}
+.w-pen{display:block;font-family:var(--mono);font-size:.6rem;letter-spacing:.08em;color:var(--g1);margin-top:4px;font-weight:400;text-align:center}
+.w-final-res{display:grid;gap:12px;margin-bottom:22px}
+@media (min-width:760px){.hl-badges,.w-final-res{grid-template-columns:1fr 1fr}}
 .home-live .cup-t{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:var(--rose);margin:22px 0 10px}
 @media (min-width:760px){.home-live .hl-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}.home-live .hl-cols .w-cards{grid-template-columns:1fr}}
 
@@ -338,20 +346,21 @@ footer img{height:38px}
       <div class="hero-row">
         <p class="lead" style="max-width:46ch">La selección de médicos de Venezuela. Desde 2014 llevamos la vinotinto al Mundial de Fútbol Médico, uniendo deporte, ciencia y hermandad entre colegas.</p>
         <div>
-          <div class="count-label">Costa Rica 2026 · faltan</div><a class="hero-live" href="#resultados" id="h-next"><span class="h-card"><span class="mono">WMFC Costa Rica 2026 · en vivo</span><b>Resultados en vivo</b><em>Ver partidos y tablas →</em></span></a>
+          <div class="count-label">Torrevieja, España 2027 · faltan</div><a class="hero-live" href="#resultados" id="h-next"><span class="h-card"><span class="mono">WMFC Costa Rica 2026 · en vivo</span><b>Resultados en vivo</b><em>Ver partidos y tablas →</em></span></a>
           <div class="count"><div><b id="cd-d">--</b><span>días</span></div><div><b id="cd-h">--</b><span>horas</span></div><div><b id="cd-m">--</b><span>min</span></div><div><b id="cd-s">--</b><span>seg</span></div></div>
         </div>
       </div>
     </div>
   </header>
   <section class="wrap home-live" id="home-live" hidden>
-    <div class="hl-head"><div><p class="mono">En vivo · WMFC Costa Rica 2026 · hora de Costa Rica (UTC-6)</p><h2>Venezuela en el Mundial</h2></div><a class="cta" href="#resultados">Tablas y todos los partidos →</a></div>
+    <div class="hl-head"><div><p class="mono">WMFC Costa Rica 2026 · resultado final</p><h2>Así nos fue en Costa Rica</h2></div><a class="cta" href="#resultados">Tablas y todos los partidos →</a></div>
+    <div class="hl-badges" id="hl-badges"></div>
     <div class="hl-cols"><div><p class="cup-t">Copa Morell · Open · fútbol 11</p><div class="w-cards" id="hl-morell"></div></div><div><p class="cup-t">Copa Vogel · Masters +45 · fútbol 7</p><div class="w-cards" id="hl-vogel"></div></div></div>
   </section>
   <div class="wrap tiles">
     <a class="tile" href="#nosotros"><img src="img-dublin-2025-equipo.jpg" alt=""><span class="arrow">→</span><span class="mono">01</span><h3>Quiénes somos</h3><p>Una organización científico-deportiva.</p></a>
-    <a class="tile" href="#trayectoria"><img src="img-natal-2014-equipo.jpg" alt=""><span class="arrow">→</span><span class="mono">02</span><h3>Trayectoria</h3><p>9 mundiales · 4.º lugar en Natal 2014.</p></a>
-    <a class="tile" href="#resultados"><img src="img-cancha-noche.jpg" alt=""><span class="arrow">→</span><span class="mono">03</span><h3>Costa Rica 2026</h3><p>Partidos, resultados y tablas en vivo.</p></a>
+    <a class="tile" href="#trayectoria"><img src="img-natal-2014-equipo.jpg" alt=""><span class="arrow">→</span><span class="mono">02</span><h3>Trayectoria</h3><p>10 mundiales · subcampeones Vogel 2026.</p></a>
+    <a class="tile" href="#resultados"><img src="img-cancha-noche.jpg" alt=""><span class="arrow">→</span><span class="mono">03</span><h3>Costa Rica 2026</h3><p>Subcampeones Vogel · 10.º Morell.</p></a>
     <a class="tile" href="#plantilla"><img src="img-dublin-2025-vogel.jpg" alt="" style="object-position:center 88%"><span class="arrow">→</span><span class="mono">04</span><h3>Plantilla</h3><p>Morell Cup y Vogel Cup (+45).</p></a>
   </div>
   <section class="wrap ig-sec">
@@ -403,7 +412,7 @@ footer img{height:38px}
 
 <!-- ============ TRAYECTORIA ============ -->
 <main class="view" data-view="trayectoria">
-  <header class="page-head"><div class="bg" style="background-image:url(img-viena-2023-himno.jpg)"></div><div class="wrap"><p class="mono">03 · Trayectoria</p><h1 class="h-xl">Eventos en los que<br>hemos participado</h1><p class="lead">Nueve mundiales jugados desde 2014. Resultados y fotos del archivo de @medicosvinotinto.</p></div></header>
+  <header class="page-head"><div class="bg" style="background-image:url(img-viena-2023-himno.jpg)"></div><div class="wrap"><p class="mono">03 · Trayectoria</p><h1 class="h-xl">Eventos en los que<br>hemos participado</h1><p class="lead">Diez mundiales jugados desde 2014. Resultados y fotos del archivo de @medicosvinotinto.</p></div></header>
   <section class="body"><div class="wrap">
     <div class="timeline" id="timeline"></div>
     <div class="next"><span class="mono">Siguiente</span><a href="#costa-rica">Costa Rica 2026 →</a></div>
@@ -412,12 +421,12 @@ footer img{height:38px}
 
 <!-- ============ COSTA RICA ============ -->
 <main class="view" data-view="costa-rica">
-  <header class="page-head"><div class="bg" style="background-image:url(img-cancha-noche.jpg)"></div><div class="wrap"><p class="mono">04 · Evento de este año</p><h1 class="h-xl">WMFC<br><span style="color:var(--rose)">Costa Rica</span> 2026</h1></div></header>
+  <header class="page-head"><div class="bg" style="background-image:url(img-cancha-noche.jpg)"></div><div class="wrap"><p class="mono">04 · Mundial 2026</p><h1 class="h-xl">WMFC<br><span style="color:var(--rose)">Costa Rica</span> 2026</h1></div></header>
   <section class="body"><div class="wrap cr-grid">
     <div>
-      <p class="lead">Del 12 al 19 de diciembre, San José recibe el mundial en <strong>Proyecto Gol</strong>, el centro de alto rendimiento y casa de las selecciones nacionales de Costa Rica. Venezuela compite en la Morell Cup y en la Vogel Cup (+45).</p>
-      <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap"><a class="cta fill" href="#resultados">Resultados en vivo →</a><a class="cta" href="#plantilla">Ver plantilla</a><a class="cta" href="https://wmfc2026.com" target="_blank" rel="noopener">wmfc2026.com ↗</a></div>
-      <div class="cr-photo"><img src="img-dublin-2025-vogel.jpg" alt="Equipo Vogel en Dublín 2025"><span>Vogel Cup · Dublín 2025</span></div>
+      <p class="lead">Del 12 al 19 de diciembre, San José recibió el mundial en <strong>Proyecto Gol</strong>, el centro de alto rendimiento y casa de las selecciones nacionales de Costa Rica. Venezuela compitió en la Morell Cup y en la Vogel Cup (+45): <strong>subcampeones en la Vogel</strong>, nuestra primera final, y <strong>10.º lugar en la Morell</strong>.</p>
+      <div style="margin-top:26px;display:flex;gap:12px;flex-wrap:wrap"><a class="cta fill" href="#resultados">Ver resultados →</a><a class="cta" href="#plantilla">Ver plantilla</a><a class="cta" href="https://wmfc2026.com" target="_blank" rel="noopener">wmfc2026.com ↗</a></div>
+      <div class="cr-photo"><img src="img-g-costa-rica-2026-vogel.jpg" alt="Equipo Vogel en Costa Rica 2026"><span>Vogel Cup · Subcampeones Costa Rica 2026</span></div>
     </div>
     <div class="cr-card">
       <div class="cr-row"><span>Fechas</span><b>12 – 19 dic 2026</b></div>
@@ -426,7 +435,8 @@ footer img{height:38px}
       <div class="cr-row"><span>Congreso</span><b>30.º Simposio Internacional de Medicina y Salud en el Deporte</b></div>
       <div class="cr-row"><span>Venezuela</span><b>Morell Cup · Vogel Cup (+45)</b></div>
       <div class="cr-row"><span>Representante</span><b>Dr. Salvador Navarrete</b></div>
-      <div class="cr-row"><span>Saque inicial</span><b id="cd-inline">--</b></div>
+      <div class="cr-row"><span>Resultado</span><b>Subcampeones Vogel · 10.º Morell</b></div>
+      <div class="cr-row"><span>Próximo mundial</span><b>Torrevieja, España · 25 sep – 2 oct 2027 · <span id="cd-inline">--</span></b></div>
     </div>
   </div>
   <div class="wrap"><div class="next"><span class="mono">Siguiente</span><a href="#resultados">Resultados →</a></div></div></section>
@@ -434,7 +444,7 @@ footer img{height:38px}
 
 <!-- ============ VENEZUELA EN EL WMFC (EN VIVO) ============ -->
 <main class="view" data-view="resultados">
-  <header class="page-head"><div class="bg" style="background-image:url(img-cancha-noche.jpg)"></div><div class="wrap"><p class="mono">Venezuela · WMFC Costa Rica 2026 · 13–19 dic</p><h1 class="h-xl">Venezuela<br>en el <span style="color:var(--rose)">WMFC</span></h1><p class="lead">Campeonato Mundial de Fútbol Médico · Costa Rica 2026. Todas las horas son de Costa Rica (UTC-6).</p></div></header>
+  <header class="page-head"><div class="bg" style="background-image:url(img-cancha-noche.jpg)"></div><div class="wrap"><p class="mono">Venezuela · WMFC Costa Rica 2026 · 13–19 dic</p><h1 class="h-xl">Venezuela<br>en el <span style="color:var(--rose)">WMFC</span></h1><p class="lead">Campeonato Mundial de Fútbol Médico · Costa Rica 2026. Subcampeones en la Copa Vogel y 10.º lugar en la Copa Morell. Horas de Costa Rica (UTC-6).</p></div></header>
   <section class="body" style="padding-top:34px"><div class="wrap">
     <div id="w-next"></div>
     <div class="w-tabs" id="w-tabs" role="tablist">
@@ -516,7 +526,8 @@ const EDITIONS=[
   {y:2023,city:'Viena',c:'Austria',ve:true,img:'img-viena-2023-himno.jpg',note:'Debut ante España. Primera vez en la Vogel Cup (+45).'},
   {y:2024,city:'Australia',c:'Australia',ve:true,img:'img-g-australia-2024-equipo.jpg',note:'Participamos solo en la Vogel Cup (+45).'},
   {y:2025,city:'Dublín',c:'Irlanda',ve:true,img:'img-dublin-2025-equipo.jpg',note:'Morell Cup y Vogel Cup (+45).'},
-  {y:2026,city:'San José',c:'Costa Rica',next:true,img:'img-cancha-noche.jpg',note:'12 – 19 de diciembre · Proyecto Gol.'},
+  {y:2026,city:'San José',c:'Costa Rica',ve:true,img:'img-g-costa-rica-2026-vogel.jpg',note:'Subcampeones en la Vogel Cup (+45): primera final de nuestra historia. 10.º lugar en la Morell Cup.'},
+  {y:2027,city:'Torrevieja',c:'España',next:true,img:'img-cancha-noche.jpg',note:'25 de septiembre – 2 de octubre · Ciudad Deportiva de Torrevieja.'},
 ];
 const ROSTER={
   morell:[
@@ -633,9 +644,17 @@ const GALLERY=[
   {y:2025,src:'img-g-dublin-2025-costa-rica.jpg',cap:'Dublín 2025 · Con Costa Rica',pos:'center 40%'},
   {y:2025,src:'img-g-dublin-2025-banco.jpg',cap:'Dublín 2025 · El banco'},
   {y:2025,src:'img-g-dublin-2025-pub.jpg',cap:'Dublín 2025 · Tercer tiempo'},
-  {y:2025,src:'img-g-dublin-2025-castillo.jpg',cap:'Dublín 2025 · Irlanda',pos:'center 60%'}
+  {y:2025,src:'img-g-dublin-2025-castillo.jpg',cap:'Dublín 2025 · Irlanda',pos:'center 60%'},
+  {y:2026,src:'img-g-costa-rica-2026-vogel.jpg',cap:'Costa Rica 2026 · Vogel Cup, subcampeones',star:1},
+  {y:2026,src:'img-g-costa-rica-2026-morell.jpg',cap:'Costa Rica 2026 · Morell Cup',star:1,pos:'center 70%'},
+  {y:2026,src:'img-g-costa-rica-2026-ceremonia-venezuela.jpg',cap:'Costa Rica 2026 · Presentación de Venezuela',pos:'center 70%'},
+  {y:2026,src:'img-g-costa-rica-2026-tercer-tiempo.jpg',cap:'Costa Rica 2026 · Tercer tiempo'},
+  {y:2026,src:'img-g-costa-rica-2026-sede.jpg',cap:'Costa Rica 2026 · En la sede del mundial',pos:'center 62%'},
+  {y:2026,src:'img-g-costa-rica-2026-descanso.jpg',cap:'Costa Rica 2026 · Descanso entre partidos',pos:'center 45%'},
+  {y:2026,src:'img-g-costa-rica-2026-bienvenidos.jpg',cap:'Costa Rica 2026 · Casa de las selecciones',pos:'center 40%'},
+  {y:2026,src:'img-g-costa-rica-2026-ceremonia.jpg',cap:'Costa Rica 2026 · Ceremonia WMFC',pos:'center 70%'}
 ];
-const KICKOFF=new Date('2026-12-12T09:00:00-06:00');
+const KICKOFF=new Date('2027-09-25T00:00:00+02:00'); // WMFC Torrevieja 2027: 25 sep – 2 oct
 /* ====================================== */
 const $=s=>document.querySelector(s);
 const ini=n=>n.split(' ').map(w=>w[0]).slice(0,2).join('');
@@ -698,7 +717,9 @@ $('#form').addEventListener('submit',async e=>{e.preventDefault();const ok=$('#o
 
   function result(m){ if(!played(m)) return null;
     const ve=m.local===VE?m.gl:m.gv, ot=m.local===VE?m.gv:m.gl;
+    if(ve===ot&&m.pl!=null&&m.pv!=null){const pv=m.local===VE?m.pl:m.pv, po=m.local===VE?m.pv:m.pl;return pv>po?['g','Ganó en penales']:['p','Perdió en penales']}
     return ve>ot?['g','Ganó']:ve<ot?['p','Perdió']:['e','Empató']; }
+  const pen=m=>m.pl!=null&&m.pv!=null?`pen. ${m.pl}–${m.pv}`:'';
   function nextVE(list){ const now=new Date();
     return list.filter(m=>isVE(m)&&!played(m)&&now<new Date(t(m).getTime()+MATCH_MIN*6e4)).sort((a,b)=>t(a)-t(b))[0]||null; }
   function live(m){const now=new Date();return now>=t(m)&&now<new Date(t(m).getTime()+MATCH_MIN*6e4)}
@@ -719,7 +740,7 @@ $('#form').addEventListener('submit',async e=>{e.preventDefault();const ok=$('#o
     return `<div class="w-card ${m===nx?'is-next':''}">
       <div class="w-meta"><span>${fdate(m.fecha)} · <b>${esc(m.hora)}</b></span>${fase}</div>
       <div class="w-teams"><div class="w-team ${m.local===VE?'ve':''}">${esc(m.local)}</div>
-        ${played(m)?`<div class="w-score">${m.gl} – ${m.gv}</div>`:'<div class="w-score tbd">Por jugar</div>'}
+        ${played(m)?`<div class="w-score">${m.gl} – ${m.gv}${pen(m)?`<small class="w-pen">${pen(m)}</small>`:''}</div>`:'<div class="w-score tbd">Por jugar</div>'}
         <div class="w-team r ${m.visita===VE?'ve':''}">${esc(m.visita)}</div></div>
       <div class="w-foot"><span>${esc(m.cancha||'')}</span>${badge}</div></div>`;
   }
@@ -753,15 +774,16 @@ $('#form').addEventListener('submit',async e=>{e.preventDefault();const ok=$('#o
     if(!DATA) return;
     const all=[]; Object.keys(CUPS).forEach(k=>{const g=DATA[k];if(g)[...g.partidos,...(g.fase_final||[])].forEach(m=>all.push({...m,cup:k}))});
     const nx=nextVE(all);
+    const fin=Object.keys(CUPS).filter(k=>DATA[k]&&DATA[k].resultado_final);
+    if(!nx&&fin.length){$('#w-next').innerHTML=`<div class="w-final-res">${fin.map(k=>`<div class="hl-badge ${/subcampe|campe/i.test(DATA[k].resultado_final)?'gold':''}"><span class="mono">Resultado final · ${CUPS[k]}</span><b>${esc(DATA[k].resultado_final)}</b></div>`).join('')}</div>`;return}
     $('#w-next').innerHTML=nx?`<div class="w-next"><span class="mono">${live(nx)?'Jugando ahora':'Próximo partido de Venezuela'} · ${CUPS[nx.cup]}</span><b>${esc(nx.local)} vs ${esc(nx.visita)}</b><span>${fdate(nx.fecha)} · ${esc(nx.hora)} (hora de Costa Rica) · ${esc(nx.cancha||'')}</span></div>`:'';
   }
 
-  // Portada: visible solo mientras dura el torneo (hasta el 19 dic, hora CR)
-  const TOURNEY_END=new Date('2026-12-20T00:00:00-06:00');
+  // Portada: resultado final de Costa Rica 2026
   function renderHome(){
     const box=$('#home-live'); if(!box||!DATA) return;
-    if(new Date()>=TOURNEY_END){box.hidden=true;return}
     box.hidden=false;
+    const bd=$('#hl-badges'); if(bd) bd.innerHTML=['vogel','morell'].filter(k=>DATA[k]&&DATA[k].resultado_final).map(k=>`<div class="hl-badge ${/subcampe|campe/i.test(DATA[k].resultado_final)?'gold':''}"><span class="mono">${CUPS[k]} · ${k==='vogel'?'Masters +45':'Open'}</span><b>${esc(DATA[k].resultado_final)}</b></div>`).join('');
     const all=[]; Object.keys(CUPS).forEach(k=>{const g=DATA[k];if(!g)return;
       const mine=[...g.partidos,...(g.fase_final||[])].filter(isVE).sort((a,b)=>t(a)-t(b));
       const nx=nextVE(mine); const el=$('#hl-'+k); if(el) el.innerHTML=mine.map(m=>card(m,nx)).join('');
